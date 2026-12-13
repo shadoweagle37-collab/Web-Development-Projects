@@ -1,0 +1,191 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  body {
+    background-color: blanchedalmond;
+  }
+}
+h1 {
+  text-align: center;
+  color: rgb(176, 176, 176);
+  background-color: rgb(147, 208, 145);
+}
+p {
+  text-align: center;
+  color: rgb(176, 176, 176);
+  background-color: rgb(147, 208, 145);
+}
+
+h2 {
+  background-color: rgb(231, 163, 110);
+  color: grey;
+  text-align: center;
+}
+
+header {
+  background-color: rgb(231, 163, 110);
+  color: white;
+  padding: 10px;
+}
+
+nav ul {
+  list-style: none;
+}
+
+ul li {
+  display: inline-block;
+  margin: 10px;
+}
+li a {
+  color: white;
+  font-weight: bold;
+}
+
+li a :hover {
+  color: aqua;
+}
+#photo {
+  background-image: url("realsun.png");
+  height: 400px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  text-align: center;
+  color: white;
+  padding: 150px;
+  font-size: 50px;
+}
+.big {
+  background-image: url("dummy.png");
+  width: 100%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: scroll;
+  text-align: center;
+}
+
+.image {
+  width: 200px;
+  padding: 50px;
+  border: 2px solid black;
+  border-width: 3px;
+  padding: 20px;
+  background-color: rgb(231, 163, 110);
+  margin-right: 155px;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: nowrap;
+  border-radius: 20px;
+}
+
+.ip {
+  width: 25%;
+  border-radius: 20px;
+}
+table {
+  width: 100%;
+  margin-top: 20px;
+}
+
+th,
+td {
+  border: 1px solid black;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background: #0077b6;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background: #e6f7ff;
+}
+
+form {
+  width: 70%;
+  margin: auto;
+  background: #f0f8ff;
+  padding: 20px;
+  border: 3px solid #0077b6;
+  border-radius: 10px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border: 2px solid orange;
+}
+
+input[type="email"] {
+  background: #ffffcc;
+}
+
+input[type="password"] {
+  background: #ffe6e6;
+}
+
+input[type="file"] {
+  background: #e6ffe6;
+}
+
+a[target="_blank"] {
+  color: red;
+}
+
+button {
+  background: #ff7f50;
+  color: white;
+  padding: 10px 20px;
+  border: 2px solid black;
+  border-radius: 10px;
+}
+
+button:hover {
+  background: hsla(20, 100%, 50%, 0.8);
+}
+
+.intro ~ section {
+  border-top: 2px dashed gray;
+}
+
+.review {
+  background: #d9f3ff;
+  padding: 20px;
+  border-radius: 10px;
+}
+#set {
+  background-image: url("beach.jpg");
+  height: auto;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: scroll;
+  text-align: center;
+  color: white;
+  padding: 15px;
+  font-size: 20px;
+}
+
+footer {
+  background: #001f3f;
+  color: rgb(132, 115, 115);
+  text-align: center;
+  padding: 20px;
+  margin-top: 20px;
+}

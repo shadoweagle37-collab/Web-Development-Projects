@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  body {
+    background-color: blanchedalmond;
+  }
+}
+h1 {
+  text-align: center;
+  color: rgb(176, 176, 176);
+  background-color: rgb(147, 208, 145);
+}
+p {
+  text-align: center;
+  color: rgb(176, 176, 176);
+  background-color: rgb(147, 208, 145);
+}
+
+h2 {
+  background-color: mediumspringgreen;
+  color: grey;
+  text-align: center;
+}
+
+header {
+  background-color: rgb(147, 208, 145);
+  color: white;
+  padding: 10px;
+}
+
+nav ul {
+  list-style: none;
+}
+
+ul li {
+  display: inline-block;
+  margin: 10px;
+}
+li a {
+  color: white;
+  font-weight: bold;
+}
+
+li a :hover {
+  color: aqua;
+}
+#photo {
+  background-image: url("beach.jpg");
+  height: 400px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  text-align: center;
+  color: white;
+  padding: 150px;
+  font-size: 50px;
+}
+.big {
+  background-image: url("yourname.jpg");
+  width: 100%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  text-align: center;
+}
+
+.image {
+  width: 200px;
+  padding: 50px;
+  border: 2px solid black;
+  border-width: 3px;
+  padding: 20px;
+  background-color: cadetblue;
+  margin-right: 155px;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: nowrap;
+}
+
+.ip {
+  width: 25%;
+}
+
+section img {
+  border-radius: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid black;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background: #0077b6;
+  color: white;
+}
+
+form {
+  width: 70%;
+  margin: auto;
+  background: #f0f8ff;
+  padding: 20px;
+  border: 2px solid #0077b6;
+  border-radius: 10px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+button {
+  background: #ff7f50;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: #ff5722;
+}
+
+footer {
+  background: #001f3f;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
